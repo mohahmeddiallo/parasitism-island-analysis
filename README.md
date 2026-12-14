@@ -41,8 +41,3 @@ pipeline installation are available on the compute nodes. If the entry point
 is not on `PATH`, export `PI_PIPELINE_ENTRYPOINT` to its installed path before
 submitting the job.
 
-## Data and privacy
-
-Do not commit genome or transcriptome data, large outputs, credentials, or data
-that cannot be redistributed. Share accessions or a data manifest when public
-data sources are available.

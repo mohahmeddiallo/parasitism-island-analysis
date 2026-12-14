@@ -1,0 +1,17 @@
+.DS_Store
+*.bam
+*.bai
+*.sam
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fa
+*.fasta
+*.fna
+*.gff
+*.gff3
+*.vcf
+results/
+output/
+work/

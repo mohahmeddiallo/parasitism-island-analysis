@@ -1,0 +1,42 @@
+groupName: SRattiClusterRun_300724
+useOrthofinder: true
+newickSpeciesTree: "(Rhabditophanes_ditinus,(Strongyloides_stercoralis,Strongyloides_ratti));"
+outgroup:
+  - name: Rhabditophanes_ditinus
+    genome: ./Rhabditophanes/rhabditophanes_kr3021.PRJEB1297.WBPS18.genomic_softmasked.fa
+    annotation: ./Rhabditophanes/rhabditophanes_kr3021.PRJEB1297.WBPS18.annotations.gff3
+ingroup:
+  - name: Strongyloides_ratti
+    genome: ./Sratti/SRAEv7.genome.v7.0.fa
+    annotation: ./Sratti/SRAEv7.WBPS18_Liftoff.gff3
+    detectionType: DGEDivergence
+    dgeMethod: "PF - iL3"
+    dgeData:
+      PF:
+        - ./Sratti/pfemale/ERR299176
+        - ./Sratti/pfemale/ERR299168
+        - ./Sratti/pfemale/ERR299170
+        - ./Sratti/pfemale/ERR299174
+        - ./Sratti/pfemale/ERR299175
+
+      iL3:
+        - ./Sratti/pfemale/ERR225784
+
+
+
+  - name: Strongyloides_stercoralis
+    genome: ./Sstercoralis/GCA_029582065.1_ASM2958206v1_genomic.fa
+    annotation: ./Sstercoralis/GCA_029582065.1.WBPS18_Liftoff.gff3
+    detectionType: DGEDivergence
+    dgeMethod: "PF - FLF"
+    dgeData:
+      PF:
+        - ./Sstercoralis/flfemale/ERR146961
+        - ./Sstercoralis/flfemale/ERR146960
+        - ./Sstercoralis/flfemale/ERR146959
+
+      FLF:
+        - ./Sstercoralis/flfemale/ERR146943
+        - ./Sstercoralis/flfemale/ERR146942
+        - ./Sstercoralis/flfemale/ERR146941
+
